@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08 15:57 ET",
+ "built": "2026-12-08 16:17 ET",
  "status_source": "dashboard_data.py --stdout (fresh)",
  "paper_only": true,
  "cast": [
@@ -608,7 +608,7 @@
   }
  ],
  "status": {
-  "generated": "2026-12-08 15:57 ET",
+  "generated": "2026-12-08 16:17 ET",
   "crypto": {
    "paper_only": true,
    "process": {
@@ -619,14 +619,14 @@
     "version": "f20e52f177be-38e0432d",
     "mode": "shadow",
     "started": "2026-12-08 12:17 ET",
-    "last_cycle_bar": "2026-12-08 15:00 ET",
-    "last_cycle_at": "2026-12-08 15:00 ET",
-    "last_cycle_age": "57 min ago",
-    "last_tick": "2026-12-08 15:56 ET",
-    "last_tick_age": "0 min ago",
-    "cycles_done": 4,
+    "last_cycle_bar": "2026-12-08 16:00 ET",
+    "last_cycle_at": "2026-12-08 16:01 ET",
+    "last_cycle_age": "17 min ago",
+    "last_tick": "2026-12-08 16:17 ET",
+    "last_tick_age": "1 min ago",
+    "cycles_done": 5,
     "cycles_failed": 0,
-    "evaluations": 35,
+    "evaluations": 44,
     "breakouts": 2,
     "qualified": 0,
     "decisions": 0,
@@ -660,27 +660,169 @@
      "candidates": 0,
      "placed": 0,
      "status": "done"
+    },
+    {
+     "bar": "12-08 16:00",
+     "breakouts": 0,
+     "candidates": 0,
+     "placed": 0,
+     "status": "done"
     }
    ],
    "gates": [
     {
      "gate": "trend_coin",
-     "count": 35
+     "count": 44
     },
     {
      "gate": "trend_btc",
-     "count": 35
+     "count": 44
     },
     {
      "gate": "breakout",
-     "count": 33
+     "count": 42
     },
     {
      "gate": "volume",
-     "count": 20
+     "count": 29
     }
    ],
    "signals": [
+    {
+     "time": "12-08 16:00",
+     "market": "BTC-PERP",
+     "venue": "hyperliquid",
+     "cls": "perp",
+     "status": "REJECTED",
+     "vol_x": 0.76,
+     "gap_pct": -1.4,
+     "failed": [
+      "breakout",
+      "volume",
+      "trend_coin",
+      "trend_btc"
+     ]
+    },
+    {
+     "time": "12-08 16:00",
+     "market": "DOGE-PERP",
+     "venue": "hyperliquid",
+     "cls": "perp",
+     "status": "REJECTED",
+     "vol_x": 0.53,
+     "gap_pct": -0.7,
+     "failed": [
+      "breakout",
+      "volume",
+      "trend_coin",
+      "trend_btc"
+     ]
+    },
+    {
+     "time": "12-08 16:00",
+     "market": "ETH-PERP",
+     "venue": "hyperliquid",
+     "cls": "perp",
+     "status": "REJECTED",
+     "vol_x": 0.97,
+     "gap_pct": -2.22,
+     "failed": [
+      "breakout",
+      "volume",
+      "trend_coin",
+      "trend_btc"
+     ]
+    },
+    {
+     "time": "12-08 16:00",
+     "market": "SOL-PERP",
+     "venue": "hyperliquid",
+     "cls": "perp",
+     "status": "REJECTED",
+     "vol_x": 0.59,
+     "gap_pct": -1.98,
+     "failed": [
+      "breakout",
+      "volume",
+      "trend_coin",
+      "trend_btc"
+     ]
+    },
+    {
+     "time": "12-08 16:00",
+     "market": "XRP-PERP",
+     "venue": "hyperliquid",
+     "cls": "perp",
+     "status": "REJECTED",
+     "vol_x": 1.32,
+     "gap_pct": -1.87,
+     "failed": [
+      "breakout",
+      "volume",
+      "trend_coin",
+      "trend_btc"
+     ]
+    },
+    {
+     "time": "12-08 16:00",
+     "market": "DOGE/USDT",
+     "venue": "okx",
+     "cls": "spot",
+     "status": "REJECTED",
+     "vol_x": 0.45,
+     "gap_pct": -0.75,
+     "failed": [
+      "breakout",
+      "volume",
+      "trend_coin",
+      "trend_btc"
+     ]
+    },
+    {
+     "time": "12-08 16:00",
+     "market": "ETH/USDT",
+     "venue": "okx",
+     "cls": "spot",
+     "status": "REJECTED",
+     "vol_x": 0.63,
+     "gap_pct": -2.22,
+     "failed": [
+      "breakout",
+      "volume",
+      "trend_coin",
+      "trend_btc"
+     ]
+    },
+    {
+     "time": "12-08 16:00",
+     "market": "SOL/USDT",
+     "venue": "okx",
+     "cls": "spot",
+     "status": "REJECTED",
+     "vol_x": 0.56,
+     "gap_pct": -2.01,
+     "failed": [
+      "breakout",
+      "volume",
+      "trend_coin",
+      "trend_btc"
+     ]
+    },
+    {
+     "time": "12-08 16:00",
+     "market": "XRP/USDT",
+     "venue": "okx",
+     "cls": "spot",
+     "status": "REJECTED",
+     "vol_x": 0.76,
+     "gap_pct": -1.87,
+     "failed": [
+      "breakout",
+      "volume",
+      "trend_coin",
+      "trend_btc"
+     ]
+    },
     {
      "time": "12-08 15:00",
      "market": "BTC-PERP",
@@ -695,148 +837,13 @@
       "trend_coin",
       "trend_btc"
      ]
-    },
-    {
-     "time": "12-08 15:00",
-     "market": "DOGE-PERP",
-     "venue": "hyperliquid",
-     "cls": "perp",
-     "status": "REJECTED",
-     "vol_x": 0.75,
-     "gap_pct": -0.77,
-     "failed": [
-      "breakout",
-      "volume",
-      "trend_coin",
-      "trend_btc"
-     ]
-    },
-    {
-     "time": "12-08 15:00",
-     "market": "ETH-PERP",
-     "venue": "hyperliquid",
-     "cls": "perp",
-     "status": "REJECTED",
-     "vol_x": 0.83,
-     "gap_pct": -2.16,
-     "failed": [
-      "breakout",
-      "volume",
-      "trend_coin",
-      "trend_btc"
-     ]
-    },
-    {
-     "time": "12-08 15:00",
-     "market": "SOL-PERP",
-     "venue": "hyperliquid",
-     "cls": "perp",
-     "status": "REJECTED",
-     "vol_x": 1.39,
-     "gap_pct": -1.85,
-     "failed": [
-      "breakout",
-      "volume",
-      "trend_coin",
-      "trend_btc"
-     ]
-    },
-    {
-     "time": "12-08 15:00",
-     "market": "XRP-PERP",
-     "venue": "hyperliquid",
-     "cls": "perp",
-     "status": "REJECTED",
-     "vol_x": 1.05,
-     "gap_pct": -1.31,
-     "failed": [
-      "breakout",
-      "volume",
-      "trend_coin",
-      "trend_btc"
-     ]
-    },
-    {
-     "time": "12-08 15:00",
-     "market": "BTC/USDT",
-     "venue": "okx",
-     "cls": "spot",
-     "status": "REJECTED",
-     "vol_x": 1.09,
-     "gap_pct": -1.03,
-     "failed": [
-      "breakout",
-      "volume",
-      "trend_coin",
-      "trend_btc"
-     ]
-    },
-    {
-     "time": "12-08 15:00",
-     "market": "DOGE/USDT",
-     "venue": "okx",
-     "cls": "spot",
-     "status": "REJECTED",
-     "vol_x": 0.95,
-     "gap_pct": -0.81,
-     "failed": [
-      "breakout",
-      "volume",
-      "trend_coin",
-      "trend_btc"
-     ]
-    },
-    {
-     "time": "12-08 15:00",
-     "market": "ETH/USDT",
-     "venue": "okx",
-     "cls": "spot",
-     "status": "REJECTED",
-     "vol_x": 0.69,
-     "gap_pct": -2.18,
-     "failed": [
-      "breakout",
-      "volume",
-      "trend_coin",
-      "trend_btc"
-     ]
-    },
-    {
-     "time": "12-08 15:00",
-     "market": "SOL/USDT",
-     "venue": "okx",
-     "cls": "spot",
-     "status": "REJECTED",
-     "vol_x": 0.82,
-     "gap_pct": -1.85,
-     "failed": [
-      "breakout",
-      "volume",
-      "trend_coin",
-      "trend_btc"
-     ]
-    },
-    {
-     "time": "12-08 15:00",
-     "market": "XRP/USDT",
-     "venue": "okx",
-     "cls": "spot",
-     "status": "REJECTED",
-     "vol_x": 0.6,
-     "gap_pct": -1.35,
-     "failed": [
-      "breakout",
-      "volume",
-      "trend_coin",
-      "trend_btc"
-     ]
     }
    ],
    "venues": [
     {
      "venue": "okx",
      "ok": true,
-     "note": "OK: 5 markets"
+     "note": "OK: 4 markets"
     },
     {
      "venue": "binance",
@@ -1566,48 +1573,48 @@
      "rows": 456,
      "from": "2026-11-19",
      "last": "2026-12-08 10:00 ET",
-     "age_h": 6.0
+     "age_h": 6.3
     },
     {
      "coin": "DOGE",
      "rows": 4320,
      "from": "2026-06-11",
      "last": "2026-12-08 09:00 ET",
-     "age_h": 7.0
+     "age_h": 7.3
     },
     {
      "coin": "ETH",
      "rows": 456,
      "from": "2026-11-19",
      "last": "2026-12-08 10:00 ET",
-     "age_h": 6.0
+     "age_h": 6.3
     },
     {
      "coin": "SOL",
      "rows": 4320,
      "from": "2026-06-11",
      "last": "2026-12-08 09:00 ET",
-     "age_h": 7.0
+     "age_h": 7.3
     },
     {
      "coin": "XRP",
      "rows": 456,
      "from": "2026-11-19",
      "last": "2026-12-08 10:00 ET",
-     "age_h": 6.0
+     "age_h": 6.3
     }
    ],
    "candles_1h": {
     "coins": 5,
     "oldest_last": "2026-12-08 10:00 ET",
-    "max_age_h": 6.0
+    "max_age_h": 6.3
    },
    "pull": {
     "log_exists": true,
-    "rate_limit_lines": 43,
+    "rate_limit_lines": 48,
     "last_loop": "[loop] 2026-12-08T14:35:02-05:00 rc=1",
     "last_failure": "COLLECT FAILED: BTC funding: RuntimeError: Hyperliquid HTTP 429 (rate limited) persisted after 6 attempts (+4 more)",
-    "log_updated": "2026-12-08 15:47 ET",
+    "log_updated": "2026-12-08 16:12 ET",
     "loop_running": true,
     "started": "2026-12-08 12:38 ET",
     "cap_ends": "2026-12-08 17:38 ET",
@@ -1615,7 +1622,7 @@
    },
    "dukascopy_xau": {
     "last_bar": "2026-12-07 18:00 ET",
-    "last_bar_age_h": 22.0,
+    "last_bar_age_h": 22.3,
     "file_updated": "2026-12-08 14:30 ET"
    }
   }
@@ -1623,7 +1630,7 @@
  "fast_gold": {
   "rule": "xau_us_open_orb_1m",
   "state": "in progress",
-  "config_frozen": "2026-12-08 15:53 ET",
+  "config_frozen": "2026-12-08 15:58 ET",
   "reports": [],
   "moves_study": [
    "moves_vs_cost.md",
@@ -1631,8 +1638,8 @@
   ],
   "download_logs": {
    "auto_research.log": [
-    "start Tue Dec  8 15:55:32 EST 2026",
-    "pass 1: 1044 files, 1038 to fetch"
+    "pass 1: 1044 files, 1038 to fetch",
+    "  50/1038: ok 9, empty 0, failed 41"
    ],
    "dl_all.log": [
     "pass 1: 326 files, 314 to fetch"

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>XAUUSD Paper Terminal · HR War Room</title>
+<meta name="description" content="MetaTrader-style XAU/USD PAPER trading terminal managed by HR. Simulated money only; no broker, no real orders.">
+<meta name="theme-color" content="#0b0e14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='22' width='10' height='26' fill='%23ef5350'/%3E%3Crect x='27' y='12' width='10' height='34' fill='%2326a69a'/%3E%3Crect x='48' y='18' width='10' height='22' fill='%23fcd34d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="terminal.css">
+</head>
+<body>
+<div class="paperbar" role="note"><b>PAPER TRADING · SIMULATED MONEY</b> No broker connection, no real orders. Not financial advice.</div>
+
+<header class="tb">
+  <a class="tb-brand" href="index.html" title="Back to the War Room"><span class="orb"></span>HR <em>Terminal</em></a>
+  <div class="tb-group" id="tfs" role="group" aria-label="Timeframe">
+    <button data-tf="M1">M1</button><button data-tf="M5" class="on">M5</button><button data-tf="M15">M15</button><button data-tf="H1">H1</button><button data-tf="H4">H4</button>
+  </div>
+  <div class="tb-group">
+    <button class="algo off" disabled title="Automated trading stays off until a gold rule passes validation"><span class="dot"></span>Algo Trading</button>
+  </div>
+  <nav class="tb-nav"><a href="index.html">War Room</a><a href="index.html#status">Trading Status</a><a class="cur" href="terminal.html">Gold Terminal</a></nav>
+</header>
+
+<div class="ws">
+  <aside class="left">
+    <section class="pane" id="mw">
+      <div class="pane-h">Market Watch <span class="clock" id="clock">--:--:-- ET</span></div>
+      <table class="mw">
+        <thead><tr><th>Symbol</th><th>Bid</th><th>Ask</th><th>Spread</th><th>Time (ET)</th></tr></thead>
+        <tbody>
+          <tr id="mw-xau"><td><span class="sym-ic"></span>XAUUSD</td><td class="b">-</td><td class="a">-</td><td class="s">-</td><td class="t">-</td></tr>
+          <tr id="mw-ref" class="ref"><td><span class="sym-ic ref"></span>XAU ref<sup>i</sup></td><td class="b" colspan="2">-</td><td class="s">mid</td><td class="t">-</td></tr>
+        </tbody>
+      </table>
+      <div class="mw-note" id="mw-note">Loading…</div>
+    </section>
+
+    <section class="pane" id="ticket">
+      <div class="pane-h">One Click Trading</div>
+      <div class="oc">
+        <button class="oc-sell" disabled><small>SELL</small><span id="oc-bid">-</span></button>
+        <div class="oc-mid"><input value="0.01" disabled aria-label="Volume (lots)"><small id="oc-spread">-</small></div>
+        <button class="oc-buy" disabled><small>BUY</small><span id="oc-ask">-</span></button>
+      </div>
+      <div class="oc-lock">🔒 Orders are managed by HR. Manual orders are disabled on this paper terminal.</div>
+    </section>
+
+    <section class="pane" id="strat">
+      <div class="pane-h">HR strategy status</div>
+      <div class="st-body" id="st-body">Loading…</div>
+    </section>
+  </aside>
+
+  <section class="center">
+    <div class="chart-head">
+      <div class="ch-title"><b>XAUUSD</b>, <span id="ch-tf">M5</span> <span class="muted">Gold vs US Dollar · BID</span></div>
+      <div class="ohlc" id="ohlc"></div>
+      <div class="gapnote" id="gapnote"></div>
+    </div>
+    <div class="chart" id="chart"><div class="chart-wm">XAUUSD · PAPER</div></div>
+    <div class="chart-foot">
+      <span class="ctab on">XAUUSD,<span id="ctab-tf">M5</span></span>
+      <span class="legend"><i class="lg d"></i>Dukascopy <i class="lg s"></i>Swissquote samples (live edge) <i class="lg r"></i>gold-api ref (dashed)</span>
+    </div>
+  </section>
+</div>
+
+<section class="toolbox">
+  <div class="tbx-tabs" role="tablist">
+    <button class="on" data-tab="trade">Trade</button>
+    <button data-tab="history">History</button>
+    <button data-tab="journal">Journal</button>
+    <button data-tab="experts">Experts</button>
+    <button data-tab="gate">Real-money gate</button>
+    <button data-tab="about">Feeds &amp; assumptions</button>
+  </div>
+  <div class="tbx-body">
+    <div class="tbx on" id="tab-trade">
+      <div class="tscroll"><table class="grid" id="pos"><thead><tr><th>Symbol</th><th>Ticket</th><th>Time (ET)</th><th>Type</th><th>Volume</th><th>Price</th><th>S / L</th><th>T / P</th><th>Price</th><th>Commission</th><th>Swap</th><th>Profit</th></tr></thead><tbody></tbody></table></div>
+      <div class="acct" id="acct"></div>
+    </div>
+    <div class="tbx" id="tab-history"><div class="tscroll"><table class="grid" id="hist"><thead><tr><th>Open (ET)</th><th>Ticket</th><th>Type</th><th>Volume</th><th>Price</th><th>Close (ET)</th><th>Price</th><th>Reason</th><th>Commission</th><th>Swap</th><th>Profit</th><th>Net</th></tr></thead><tbody></tbody></table></div><div class="acct" id="hist-sum"></div></div>
+    <div class="tbx" id="tab-journal"><div class="log" id="journal"></div></div>
+    <div class="tbx" id="tab-experts"><div class="log" id="experts"></div></div>
+    <div class="tbx" id="tab-gate"><div id="gate"></div></div>
+    <div class="tbx" id="tab-about"><div id="about" class="about"></div></div>
+  </div>
+</section>
+
+<footer class="sb">
+  <span id="sb-feed"><i class="led"></i>Connecting…</span>
+  <span id="sb-age">snapshot -</span>
+  <span id="sb-mkt">market -</span>
+  <span class="sb-r">Paper account · simulated USD · times in ET</span>
+</footer>
+
+<script src="vendor/lightweight-charts.standalone.production.js"></script>
+<script src="terminal.js"></script>
+</body>
+</html>

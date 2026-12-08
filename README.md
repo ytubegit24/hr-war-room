@@ -6,6 +6,12 @@ decision timeline with verdict badges. A second tab shows trading status, with *
 
 **Paper trading only. Not financial advice.** No live orders, no exchange keys.
 
+## Gold terminal (`docs/terminal.html`)
+A MetaTrader-style XAU/USD **paper** terminal managed by HR (simulated money, no broker, no real orders). It
+reads the paper engine's snapshot from the `terminal-data` branch (one squashed, force-pushed commit, about every
+2 minutes) and a browser-side indicative gold price from gold-api.com (never used for fills). The chart uses
+TradingView Lightweight Charts (Apache-2.0, vendored in `docs/vendor/`).
+
 ## Honesty rules
 * Every bubble paraphrases a real record and shows its source (a file name or an owner chat message id).
 * Owner (Calvin) lines come from HR's chat log with him; times are ET.

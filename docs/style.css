@@ -210,3 +210,7 @@ td{white-space:nowrap;padding:7px 6px;border-bottom:1px solid rgba(148,163,255,.
   .tl{flex-basis:150px}
 }
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+
+.tablink{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:99px;color:var(--gold);font-weight:700;font-size:14px;text-decoration:none;transition:.25s}
+.tablink span{font-size:9.5px;letter-spacing:.08em;padding:1px 6px;border-radius:99px;background:rgba(252,211,77,.15);border:1px solid rgba(252,211,77,.4)}
+.tablink:hover{background:rgba(252,211,77,.1)}
