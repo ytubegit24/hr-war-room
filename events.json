@@ -560,7 +560,7 @@
   {
    "id": "fast",
    "time_et": "2026-12-08 15:41 ET",
-   "time_basis": "file time of research_config_metal_fast.yaml",
+   "time_basis": "file time of research_config_metal_fast.yaml when first checked (15:41 ET). The file was modified again at 15:53 ET; the change was not reviewed here.",
    "title": "Fast gold: gold-native research",
    "verdict": "IN PROGRESS",
    "thread": [
@@ -599,7 +599,7 @@
      "kind": "status",
      "text": "Step 1 first: how far does gold move in seconds and minutes versus what a round trip costs? Downloading Dukascopy 1m and tick files now.",
      "src": "metal_fast/moves.py; research_output_metal_fast/dl_*.log",
-     "uncertain": "No results yet. README_METAL_FAST.md, named as the pre-registration, is not on disk yet.",
+     "uncertain": "No rule results yet. A first moves-vs-cost draft is on disk with partial data coverage and is not shown as a finding. README_METAL_FAST.md, named as the pre-registration, is not on disk yet.",
      "live": "fastgold"
     }
    ]

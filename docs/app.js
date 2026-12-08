@@ -307,8 +307,9 @@
       <div class="held"><b>1h gold shadow: on hold, never started.</b> Calvin ruled that gold and crypto rules must be separate, and chose to wait for a gold-native rule. The 1h rule is a crypto breakout adapted for gold. <span class="mono" style="color:var(--muted)">source · CHANGES.md; owner chat t17u, t17s1</span></div>
       <div class="sec"><h3>Fast gold · gold-native research</h3><div class="fg">
         <div><span class="spin"></span><b>${esc(fg.rule)}</b> · ${badge("IN PROGRESS")}</div>
-        <p class="note" style="margin:8px 0">US-open opening-range breakout on 1m bid/ask bars: range 08:30-09:00 ET, entries 09:00-11:30 ET, stop at range midpoint, 2R target, flat by 15:00 ET. Frozen ${esc(fg.config_frozen)} before testing. Own trial log and holdout.</p>
+        <p class="note" style="margin:8px 0">US-open opening-range breakout on 1m bid/ask bars: range 08:30-09:00 ET, entries 09:00-11:30 ET, stop at range midpoint, 2R target, flat by 15:00 ET. The config marks the rule FROZEN before testing; config file last modified ${esc(fg.config_frozen)}. Own trial log and holdout.</p>
         <div class="mono" style="color:#e9d5ff">${Object.entries(fg.download_logs || {}).map(([k, v]) => `${esc(k)}: ${esc(v.join(" / "))}`).join("<br>")}</div>
+        ${fg.moves_coverage && fg.moves_coverage.tick_hours_expected ? `<div class="mono" style="color:#e9d5ff;margin-top:6px">draft coverage: tick hours ${fg.moves_coverage.tick_hours_loaded}/${fg.moves_coverage.tick_hours_expected} loaded · 1m days missing ${fg.moves_coverage.minute_days_missing}/${fg.moves_coverage.minute_days_expected}</div>` : ""}
         <p class="note" style="margin:8px 0 0">${esc(fg.note || "")} ${fg.preregistration_doc_present ? "" : "The pre-registration doc (README_METAL_FAST.md) is not on disk yet."}</p>
       </div></div>
       <div class="sec"><h3>Trial 1 · 1h breakout adapted from crypto</h3>${scoreTable(sb)}

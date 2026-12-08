@@ -95,17 +95,32 @@ def fast_gold_status() -> dict:
     cp = os.path.join(PIPE, "research_config_metal_fast.yaml")
     if os.path.exists(cp):
         cfg_mtime = datetime.fromtimestamp(os.path.getmtime(cp), ET).strftime("%Y-%m-%d %H:%M ET")
-    state = "results in" if reports else ("moves study done" if moves else "in progress")
+    coverage = {}
+    mj = os.path.join(out_dir, "moves_vs_cost.json")
+    if os.path.exists(mj):
+        try:
+            with open(mj) as f:
+                m = json.load(f)
+            tc, mc = m.get("tick_coverage", {}), m.get("minute_coverage", {})
+            coverage = {"tick_hours_loaded": tc.get("loaded"), "tick_hours_expected": tc.get("expected_in_session"),
+                        "minute_days_missing": mc.get("days_missing"), "minute_days_expected": mc.get("days_expected")}
+        except (OSError, ValueError):
+            coverage = {"note": "moves_vs_cost.json unreadable (probably being written)"}
+    # Never present a draft as a finding: the researcher has not reported yet.
+    state = "rule results on disk" if reports else "in progress"
     return {
         "rule": "xau_us_open_orb_1m",
         "state": state,
-        "config_frozen": cfg_mtime,
+        "config_frozen": cfg_mtime,  # last-modified time of the config file,
         "reports": reports,
         "moves_study": moves,
         "download_logs": logs,
         "gold_rule_versions_in_trial_log": trials,
         "preregistration_doc_present": os.path.exists(os.path.join(PIPE, "README_METAL_FAST.md")),
-        "note": "No fast-gold results yet." if not reports and not moves else "",
+        "moves_coverage": coverage,
+        "note": ("No fast-gold rule results yet." + (" A first moves-vs-cost draft is on disk with partial data coverage;"
+                 " not shown until the Fast-Gold Researcher reports." if moves else "")) if not reports else
+                "Rule reports are on disk but not yet reviewed by HR.",
     }
 
 
