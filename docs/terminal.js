@@ -59,11 +59,11 @@
   }
   // Candle gaps inside trading hours (not the 17:00-18:00 ET break, not weekends) are flagged, never filled.
   function flagGaps(rows) {
-    const gaps = [];
+    const gaps = [], tfs = { M1: 60, M5: 300, M15: 900, H1: 3600, H4: 14400 }[tf];
+    const thr = Math.max(3 * tfs, tfs + 3600);      // the 17:00-18:00 ET daily break is not a gap
     for (let i = 1; i < rows.length; i++) {
       const a = rows[i - 1][0], b = rows[i][0], d = b - a;
-      if (d <= 5400 || d > 40 * 3600) continue;
-      if (new Date(a * 1000).getUTCDay() === 5 && d > 40 * 3600) continue;
+      if (d <= thr || d > 40 * 3600) continue;       // > 40 h = weekend / holiday close
       gaps.push([a, b]);
     }
     const g = gaps.slice(-2).map(([a, b]) => `${fmtDT.format(new Date(a * 1000))}–${fmtDT.format(new Date(b * 1000))} ET`);
@@ -221,17 +221,28 @@
       via = "commit " + headSha.slice(0, 7);
       return { base: RAW + headSha + "/", sha: headSha };
     } catch (e) {
+      // Fallback 1: the publisher also writes time-bucketed copies (snap/<unix/120>.json). A brand-new path
+      // is not in the CDN cache yet, so the newest bucket that exists is fresh.
+      const nowB = Math.floor(Date.now() / 120000);
+      for (let k = 0; k < 8; k++) {
+        const b = nowB - k;
+        try {
+          const r = await fetch(DATA + "snap/s" + b + ".json", { cache: "no-store" });
+          if (r.ok) { via = "time bucket " + b; return { base: DATA + "snap/", bucket: b, sha: "b" + b, pre: await r.json() }; }
+        } catch (_) { /* try older */ }
+      }
       via = "branch (CDN may lag up to 5 min)";
       return { base: DATA, sha: "branch-" + Math.floor(Date.now() / CANDLES_EVERY), bust: true };
     }
   }
   async function refresh(first) {
-    const { base, sha, bust } = await resolveBase();
-    try { const s = await getJSON(base + "state.json", bust); if (!state || s.generated_ms >= state.generated_ms) state = s; stateErr = null; }
+    const { base, sha, bust, bucket, pre } = await resolveBase();
+    const sName = bucket ? "s" + bucket + ".json" : "state.json", cName = bucket ? "c" + bucket + ".json" : "candles.json";
+    try { const s = pre || await getJSON(base + sName, bust); if (!state || s.generated_ms >= state.generated_ms) state = s; stateErr = null; }
     catch (e) { stateErr = e.message; }
     render(); renderStatus();
     if (sha !== lastCandlesSha) {
-      try { const c = await getJSON(base + "candles.json", bust); if (!candles || c.generated_ms >= candles.generated_ms) { candles = c; drawCandles(!first); } lastCandlesSha = sha; }
+      try { const c = await getJSON(base + cName, bust); if (!candles || c.generated_ms >= candles.generated_ms) { candles = c; drawCandles(!first); } lastCandlesSha = sha; }
       catch (e) { if (first) $("#ohlc").innerHTML = `<span class="stale">candles unavailable (${esc(e.message)})</span>`; }
     }
   }

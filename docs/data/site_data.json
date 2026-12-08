@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08 16:17 ET",
+ "built": "2026-12-08 16:21 ET",
  "status_source": "dashboard_data.py --stdout (fresh)",
  "paper_only": true,
  "cast": [
@@ -608,7 +608,7 @@
   }
  ],
  "status": {
-  "generated": "2026-12-08 16:17 ET",
+  "generated": "2026-12-08 16:21 ET",
   "crypto": {
    "paper_only": true,
    "process": {
@@ -621,9 +621,9 @@
     "started": "2026-12-08 12:17 ET",
     "last_cycle_bar": "2026-12-08 16:00 ET",
     "last_cycle_at": "2026-12-08 16:01 ET",
-    "last_cycle_age": "17 min ago",
-    "last_tick": "2026-12-08 16:17 ET",
-    "last_tick_age": "1 min ago",
+    "last_cycle_age": "20 min ago",
+    "last_tick": "2026-12-08 16:21 ET",
+    "last_tick_age": "0 min ago",
     "cycles_done": 5,
     "cycles_failed": 0,
     "evaluations": 44,
@@ -1573,41 +1573,41 @@
      "rows": 456,
      "from": "2026-11-19",
      "last": "2026-12-08 10:00 ET",
-     "age_h": 6.3
+     "age_h": 6.4
     },
     {
      "coin": "DOGE",
      "rows": 4320,
      "from": "2026-06-11",
      "last": "2026-12-08 09:00 ET",
-     "age_h": 7.3
+     "age_h": 7.4
     },
     {
      "coin": "ETH",
      "rows": 456,
      "from": "2026-11-19",
      "last": "2026-12-08 10:00 ET",
-     "age_h": 6.3
+     "age_h": 6.4
     },
     {
      "coin": "SOL",
      "rows": 4320,
      "from": "2026-06-11",
      "last": "2026-12-08 09:00 ET",
-     "age_h": 7.3
+     "age_h": 7.4
     },
     {
      "coin": "XRP",
      "rows": 456,
      "from": "2026-11-19",
      "last": "2026-12-08 10:00 ET",
-     "age_h": 6.3
+     "age_h": 6.4
     }
    ],
    "candles_1h": {
     "coins": 5,
     "oldest_last": "2026-12-08 10:00 ET",
-    "max_age_h": 6.3
+    "max_age_h": 6.4
    },
    "pull": {
     "log_exists": true,
@@ -1622,7 +1622,7 @@
    },
    "dukascopy_xau": {
     "last_bar": "2026-12-07 18:00 ET",
-    "last_bar_age_h": 22.3,
+    "last_bar_age_h": 22.4,
     "file_updated": "2026-12-08 14:30 ET"
    }
   }
