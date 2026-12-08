@@ -1,6 +1,6 @@
 {
- "built": "2026-12-08 17:52 ET",
- "status_source": "dashboard_data.py --stdout (fresh)",
+ "built": "2026-12-08 18:55 ET",
+ "status_source": "dashboard_data.py failed (KeyError: 'results'); using last dashboard_data.json",
  "paper_only": true,
  "cast": [
   {
