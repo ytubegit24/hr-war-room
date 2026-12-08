@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HR War Room · Paper-Trading Pipeline</title>
+<meta name="description" content="HR and its hired helpers debating and deciding on a paper-trading research pipeline. Every line is sourced. Paper trading only.">
+<meta name="theme-color" content="#060912">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop offset='0' stop-color='%23e0f2fe'/%3E%3Cstop offset='.5' stop-color='%2338bdf8'/%3E%3Cstop offset='1' stop-color='%237c3aed'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='14' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%237dd3fc' stroke-width='2' stroke-dasharray='4 5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true"><span></span></div>
+    <div>
+      <h1>HR <em>War Room</em></h1>
+      <p class="sub">HR and its hired team debate and decide. Calvin makes the final calls. <span class="paper-pill">PAPER ONLY</span></p>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-view="room" role="tab" aria-selected="true">War Room</button>
+    <button class="tab" data-view="status" role="tab" aria-selected="false">Trading Status</button>
+  </nav>
+</header>
+
+<section class="strip" id="strip"></section>
+
+<main>
+  <section id="view-room" class="view active">
+    <div class="room">
+      <div class="stage-wrap">
+        <div class="stage" id="stage">
+          <svg id="orbit" viewBox="0 0 1000 1000" aria-label="HR at the center with its helpers orbiting"></svg>
+          <div id="bubbles"></div>
+        </div>
+        <div class="controls">
+          <button id="prev" aria-label="Previous decision">&#9664;</button>
+          <button id="play" aria-label="Pause">&#10074;&#10074;</button>
+          <button id="next" aria-label="Next decision">&#9654;</button>
+          <span id="clock" class="clock"></span>
+        </div>
+      </div>
+      <aside class="thread" id="thread">
+        <div class="thread-head" id="threadHead"></div>
+        <div class="thread-body" id="threadBody"></div>
+      </aside>
+    </div>
+    <div class="timeline-wrap">
+      <div class="tl-title"><span>Decision timeline</span><small>Dec 8, 2026 · all times ET</small></div>
+      <div class="timeline" id="timeline"></div>
+    </div>
+    <section class="cast-sec">
+      <h2>The team <small>each role checked against its own files</small></h2>
+      <div class="cast" id="cast"></div>
+    </section>
+  </section>
+
+  <section id="view-status" class="view">
+    <div class="status-note" id="statusNote"></div>
+    <div class="markets">
+      <article class="market crypto" id="crypto"></article>
+      <article class="market gold" id="gold"></article>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><strong>Paper trading only. Not financial advice.</strong> No live orders, no exchange keys. Research and decisions only.</p>
+  <p class="muted">Every speech line paraphrases a real record and shows its source. Owner lines come from HR's chat log with Calvin. Backtest curves are research results, not forward trading. <span id="built"></span></p>
+</footer>
+
+<script src="data/site_data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
