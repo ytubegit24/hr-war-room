@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08 16:22 ET",
+ "built": "2026-12-08 16:25 ET",
  "status_source": "dashboard_data.py --stdout (fresh)",
  "paper_only": true,
  "cast": [
@@ -608,7 +608,7 @@
   }
  ],
  "status": {
-  "generated": "2026-12-08 16:22 ET",
+  "generated": "2026-12-08 16:25 ET",
   "crypto": {
    "paper_only": true,
    "process": {
@@ -621,9 +621,9 @@
     "started": "2026-12-08 12:17 ET",
     "last_cycle_bar": "2026-12-08 16:00 ET",
     "last_cycle_at": "2026-12-08 16:01 ET",
-    "last_cycle_age": "21 min ago",
-    "last_tick": "2026-12-08 16:22 ET",
-    "last_tick_age": "0 min ago",
+    "last_cycle_age": "24 min ago",
+    "last_tick": "2026-12-08 16:24 ET",
+    "last_tick_age": "1 min ago",
     "cycles_done": 5,
     "cycles_failed": 0,
     "evaluations": 44,
@@ -1611,10 +1611,10 @@
    },
    "pull": {
     "log_exists": true,
-    "rate_limit_lines": 48,
+    "rate_limit_lines": 50,
     "last_loop": "[loop] 2026-12-08T14:35:02-05:00 rc=1",
     "last_failure": "COLLECT FAILED: BTC funding: RuntimeError: Hyperliquid HTTP 429 (rate limited) persisted after 6 attempts (+4 more)",
-    "log_updated": "2026-12-08 16:12 ET",
+    "log_updated": "2026-12-08 16:23 ET",
     "loop_running": true,
     "started": "2026-12-08 12:38 ET",
     "cap_ends": "2026-12-08 17:38 ET",

@@ -67,7 +67,7 @@
       gaps.push([a, b]);
     }
     const g = gaps.slice(-2).map(([a, b]) => `${fmtDT.format(new Date(a * 1000))}–${fmtDT.format(new Date(b * 1000))} ET`);
-    $("#gapnote").textContent = g.length ? `⚠ No candles for ${g.join(", ")} (feed backfill pending; the chart joins across gaps)` : "";
+    $("#gapnote").textContent = g.length ? `⚠ No candles for ${g.join(", ")} (market closure or data not yet backfilled; the chart joins across gaps)` : "";
   }
   function showOHLC(r) {
     if (!r) { $("#ohlc").innerHTML = '<span class="stale">no candles yet</span>'; return; }
