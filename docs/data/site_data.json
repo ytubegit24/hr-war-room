@@ -1,6 +1,6 @@
 {
- "built": "2026-12-08 18:55 ET",
- "status_source": "dashboard_data.py failed (KeyError: 'results'); using last dashboard_data.json",
+ "built": "2026-12-08 18:58 ET",
+ "status_source": "dashboard_data.py --stdout (fresh)",
  "paper_only": true,
  "cast": [
   {
@@ -608,7 +608,7 @@
   }
  ],
  "status": {
-  "generated": "2026-12-08 17:52 ET",
+  "generated": "2026-12-08 18:58 ET",
   "crypto": {
    "paper_only": true,
    "process": {
@@ -619,14 +619,14 @@
     "version": "f20e52f177be-38e0432d",
     "mode": "shadow",
     "started": "2026-12-08 12:17 ET",
-    "last_cycle_bar": "2026-12-08 17:00 ET",
-    "last_cycle_at": "2026-12-08 17:00 ET",
-    "last_cycle_age": "53 min ago",
-    "last_tick": "2026-12-08 17:51 ET",
-    "last_tick_age": "1 min ago",
-    "cycles_done": 6,
+    "last_cycle_bar": "2026-12-08 18:00 ET",
+    "last_cycle_at": "2026-12-08 18:00 ET",
+    "last_cycle_age": "59 min ago",
+    "last_tick": "2026-12-08 18:58 ET",
+    "last_tick_age": "0 min ago",
+    "cycles_done": 7,
     "cycles_failed": 0,
-    "evaluations": 54,
+    "evaluations": 64,
     "breakouts": 2,
     "qualified": 0,
     "decisions": 0,
@@ -674,35 +674,42 @@
      "candidates": 0,
      "placed": 0,
      "status": "done"
+    },
+    {
+     "bar": "12-08 18:00",
+     "breakouts": 0,
+     "candidates": 0,
+     "placed": 0,
+     "status": "done"
     }
    ],
    "gates": [
     {
      "gate": "trend_coin",
-     "count": 54
+     "count": 64
     },
     {
      "gate": "trend_btc",
-     "count": 54
+     "count": 64
     },
     {
      "gate": "breakout",
-     "count": 52
+     "count": 62
     },
     {
      "gate": "volume",
-     "count": 39
+     "count": 49
     }
    ],
    "signals": [
     {
-     "time": "12-08 17:00",
+     "time": "12-08 18:00",
      "market": "BTC-PERP",
      "venue": "hyperliquid",
      "cls": "perp",
      "status": "REJECTED",
-     "vol_x": 0.55,
-     "gap_pct": -1.5,
+     "vol_x": 0.83,
+     "gap_pct": -1.26,
      "failed": [
       "breakout",
       "volume",
@@ -711,13 +718,13 @@
      ]
     },
     {
-     "time": "12-08 17:00",
+     "time": "12-08 18:00",
      "market": "DOGE-PERP",
      "venue": "hyperliquid",
      "cls": "perp",
      "status": "REJECTED",
-     "vol_x": 0.4,
-     "gap_pct": -1.32,
+     "vol_x": 0.35,
+     "gap_pct": -1.29,
      "failed": [
       "breakout",
       "volume",
@@ -726,13 +733,13 @@
      ]
     },
     {
-     "time": "12-08 17:00",
+     "time": "12-08 18:00",
      "market": "ETH-PERP",
      "venue": "hyperliquid",
      "cls": "perp",
      "status": "REJECTED",
-     "vol_x": 0.61,
-     "gap_pct": -2.25,
+     "vol_x": 0.4,
+     "gap_pct": -2.13,
      "failed": [
       "breakout",
       "volume",
@@ -741,13 +748,13 @@
      ]
     },
     {
-     "time": "12-08 17:00",
+     "time": "12-08 18:00",
      "market": "SOL-PERP",
      "venue": "hyperliquid",
      "cls": "perp",
      "status": "REJECTED",
-     "vol_x": 0.47,
-     "gap_pct": -2.04,
+     "vol_x": 0.84,
+     "gap_pct": -1.81,
      "failed": [
       "breakout",
       "volume",
@@ -756,13 +763,13 @@
      ]
     },
     {
-     "time": "12-08 17:00",
+     "time": "12-08 18:00",
      "market": "XRP-PERP",
      "venue": "hyperliquid",
      "cls": "perp",
      "status": "REJECTED",
-     "vol_x": 0.53,
-     "gap_pct": -1.78,
+     "vol_x": 0.99,
+     "gap_pct": -1.62,
      "failed": [
       "breakout",
       "volume",
@@ -771,13 +778,13 @@
      ]
     },
     {
-     "time": "12-08 17:00",
+     "time": "12-08 18:00",
      "market": "BTC/USDT",
      "venue": "okx",
      "cls": "spot",
      "status": "REJECTED",
-     "vol_x": 0.32,
-     "gap_pct": -1.52,
+     "vol_x": 0.42,
+     "gap_pct": -1.27,
      "failed": [
       "breakout",
       "volume",
@@ -786,13 +793,13 @@
      ]
     },
     {
-     "time": "12-08 17:00",
+     "time": "12-08 18:00",
      "market": "DOGE/USDT",
      "venue": "okx",
      "cls": "spot",
      "status": "REJECTED",
-     "vol_x": 0.46,
-     "gap_pct": -1.34,
+     "vol_x": 0.26,
+     "gap_pct": -1.28,
      "failed": [
       "breakout",
       "volume",
@@ -801,13 +808,13 @@
      ]
     },
     {
-     "time": "12-08 17:00",
+     "time": "12-08 18:00",
      "market": "ETH/USDT",
      "venue": "okx",
      "cls": "spot",
      "status": "REJECTED",
-     "vol_x": 0.62,
-     "gap_pct": -2.29,
+     "vol_x": 0.55,
+     "gap_pct": -2.17,
      "failed": [
       "breakout",
       "volume",
@@ -816,13 +823,13 @@
      ]
     },
     {
-     "time": "12-08 17:00",
+     "time": "12-08 18:00",
      "market": "SOL/USDT",
      "venue": "okx",
      "cls": "spot",
      "status": "REJECTED",
-     "vol_x": 0.62,
-     "gap_pct": -2.06,
+     "vol_x": 0.47,
+     "gap_pct": -1.82,
      "failed": [
       "breakout",
       "volume",
@@ -831,13 +838,13 @@
      ]
     },
     {
-     "time": "12-08 17:00",
+     "time": "12-08 18:00",
      "market": "XRP/USDT",
      "venue": "okx",
      "cls": "spot",
      "status": "REJECTED",
-     "vol_x": 0.51,
-     "gap_pct": -1.79,
+     "vol_x": 0.37,
+     "gap_pct": -1.61,
      "failed": [
       "breakout",
       "volume",
@@ -1157,6 +1164,7 @@
      "trades": 40,
      "mean_bp": -11.5,
      "median_bp": -30.4,
+     "mean_r": -1.09,
      "stressed_bp": -17.5,
      "win_rate": 30.0,
      "t": -1.38,
@@ -1170,7 +1178,8 @@
      "window": [
       "2026-11-21",
       "2026-12-01"
-     ]
+     ],
+     "format": "legacy"
     },
     {
      "rule": "breakout_v1",
@@ -1180,6 +1189,7 @@
      "trades": 467,
      "mean_bp": -22.9,
      "median_bp": -35.1,
+     "mean_r": -2.036,
      "stressed_bp": -28.9,
      "win_rate": 25.7,
      "t": -11.09,
@@ -1193,7 +1203,8 @@
      "window": [
       "2026-06-11",
       "2026-09-27"
-     ]
+     ],
+     "format": "legacy"
     },
     {
      "rule": "breakout_v1",
@@ -1203,6 +1214,7 @@
      "trades": 10,
      "mean_bp": -11.4,
      "median_bp": -22.7,
+     "mean_r": -0.551,
      "stressed_bp": -17.4,
      "win_rate": 40.0,
      "t": -0.53,
@@ -1216,7 +1228,8 @@
      "window": [
       "2026-12-01",
       "2026-12-05"
-     ]
+     ],
+     "format": "legacy"
     },
     {
      "rule": "breakout_v1",
@@ -1226,6 +1239,7 @@
      "trades": 148,
      "mean_bp": -30.4,
      "median_bp": -33.9,
+     "mean_r": -2.265,
      "stressed_bp": -36.4,
      "win_rate": 16.9,
      "t": -13.37,
@@ -1239,33 +1253,8 @@
      "window": [
       "2026-09-27",
       "2026-11-02"
-     ]
-    },
-    {
-     "rule": "breakout_v2_1h",
-     "version": "f20e52f177be-38e0432d",
-     "cls": "spot",
-     "split": "build",
-     "trades": 216,
-     "mean_bp": -3.8,
-     "median_bp": -100.1,
-     "stressed_bp": -9.8,
-     "win_rate": 32.4,
-     "t": -0.18,
-     "stressed_t": -0.46,
-     "req_t": 1.96,
-     "verdict": "BLOCK",
-     "reasons": [
-      "stressed mean -9.80 bp not above 0 bp",
-      "stressed t-stat -0.46 below 1.96 required for the number of variants tried"
      ],
-     "flags": [],
-     "holdout": "Frozen, not opened",
-     "trials_logged": 2,
-     "window": [
-      "2025-06-16",
-      "2026-05-06"
-     ]
+     "format": "legacy"
     },
     {
      "rule": "breakout_v2_1h",
@@ -1275,6 +1264,7 @@
      "trades": 64,
      "mean_bp": 80.0,
      "median_bp": -99.6,
+     "mean_r": 0.764,
      "stressed_bp": 73.9,
      "win_rate": 31.2,
      "t": 1.11,
@@ -1293,35 +1283,36 @@
      "window": [
       "2026-05-14",
       "2026-09-16"
-     ]
+     ],
+     "format": "legacy"
     },
     {
      "rule": "breakout_v2_1h",
      "version": "f20e52f177be-38e0432d",
      "cls": "spot",
-     "split": "validate",
-     "trades": 35,
-     "mean_bp": 119.5,
-     "median_bp": -63.7,
-     "stressed_bp": 113.4,
-     "win_rate": 45.7,
-     "t": 1.31,
-     "stressed_t": 1.24,
+     "split": "build",
+     "trades": 216,
+     "mean_bp": -3.8,
+     "median_bp": -100.1,
+     "mean_r": -0.017,
+     "stressed_bp": -9.8,
+     "win_rate": 32.4,
+     "t": -0.18,
+     "stressed_t": -0.46,
      "req_t": 1.96,
      "verdict": "BLOCK",
      "reasons": [
-      "only 35 held-out trades (need >= 50)",
-      "stressed t-stat 1.24 below 1.96 required for the number of variants tried"
+      "stressed mean -9.80 bp not above 0 bp",
+      "stressed t-stat -0.46 below 1.96 required for the number of variants tried"
      ],
-     "flags": [
-      "128% of profit came from one month"
-     ],
+     "flags": [],
      "holdout": "Frozen, not opened",
      "trials_logged": 2,
      "window": [
-      "2026-05-06",
-      "2026-08-22"
-     ]
+      "2025-06-16",
+      "2026-05-06"
+     ],
+     "format": "legacy"
     },
     {
      "rule": "breakout_v2_1h",
@@ -1331,6 +1322,7 @@
      "trades": 24,
      "mean_bp": 49.9,
      "median_bp": -118.2,
+     "mean_r": 0.345,
      "stressed_bp": 43.9,
      "win_rate": 41.7,
      "t": 0.82,
@@ -1349,7 +1341,152 @@
      "window": [
       "2026-09-16",
       "2026-10-28"
-     ]
+     ],
+     "format": "legacy"
+    },
+    {
+     "rule": "breakout_v2_1h",
+     "version": "f20e52f177be-38e0432d",
+     "cls": "spot",
+     "split": "validate",
+     "trades": 35,
+     "mean_bp": 119.5,
+     "median_bp": -63.7,
+     "mean_r": 0.466,
+     "stressed_bp": 113.4,
+     "win_rate": 45.7,
+     "t": 1.31,
+     "stressed_t": 1.24,
+     "req_t": 1.96,
+     "verdict": "BLOCK",
+     "reasons": [
+      "only 35 held-out trades (need >= 50)",
+      "stressed t-stat 1.24 below 1.96 required for the number of variants tried"
+     ],
+     "flags": [
+      "128% of profit came from one month"
+     ],
+     "holdout": "Frozen, not opened",
+     "trials_logged": 2,
+     "window": [
+      "2026-05-06",
+      "2026-08-22"
+     ],
+     "format": "legacy"
+    },
+    {
+     "rule": "breakout_v2_1h_v21",
+     "version": "ff7fd41491d0-5b5b6806",
+     "cls": "portfolio (perp+spot)",
+     "split": "build",
+     "trades": 1347,
+     "mean_bp": -38.6,
+     "median_bp": null,
+     "mean_r": -0.071,
+     "stressed_bp": -49.3,
+     "win_rate": 28.5,
+     "t": -1.62,
+     "stressed_t": -2.22,
+     "req_t": 2.128,
+     "verdict": "BLOCK",
+     "reasons": [
+      "required_t: stressed t -2.22 vs required 2.128",
+      "positive_expectancy: mean -0.0706 R/trade"
+     ],
+     "flags": [],
+     "holdout": "Frozen, not opened",
+     "trials_logged": 3,
+     "window": [
+      "2023-11-30",
+      "2025-09-22"
+     ],
+     "format": "checklist"
+    },
+    {
+     "rule": "breakout_v2_1h_v21",
+     "version": "ff7fd41491d0-5b5b6806",
+     "cls": "portfolio (perp+spot)",
+     "split": "validate",
+     "trades": 323,
+     "mean_bp": 36.8,
+     "median_bp": null,
+     "mean_r": 0.012,
+     "stressed_bp": 26.0,
+     "win_rate": 27.9,
+     "t": 0.09,
+     "stressed_t": -0.15,
+     "req_t": 2.128,
+     "verdict": "BLOCK",
+     "reasons": [
+      "required_t: stressed t -0.15 vs required 2.128",
+      "positive_at_2x_slippage: mean -0.0199 R/trade at 2x slippage"
+     ],
+     "flags": [
+      "564% of profit from 2026-04"
+     ],
+     "holdout": "Frozen, not opened",
+     "trials_logged": 3,
+     "window": [
+      "2025-09-22",
+      "2026-05-01"
+     ],
+     "format": "checklist"
+    },
+    {
+     "rule": "okx_funding_carry_v1",
+     "version": "25b1e183a352-5b5b6806",
+     "cls": "carry",
+     "split": "build",
+     "trades": 22,
+     "mean_bp": -37.2,
+     "median_bp": null,
+     "mean_r": -0.07,
+     "stressed_bp": -52.0,
+     "win_rate": 50.0,
+     "t": -0.3,
+     "stressed_t": -0.42,
+     "req_t": 2.2414,
+     "verdict": "BLOCK",
+     "reasons": [
+      "min_trades: 22 trades (need >= 50)",
+      "required_t: stressed t -0.42 vs required 2.241"
+     ],
+     "flags": [],
+     "holdout": "Frozen, not opened",
+     "trials_logged": 4,
+     "window": [
+      "2023-11-30",
+      "2025-09-22"
+     ],
+     "format": "checklist"
+    },
+    {
+     "rule": "okx_funding_carry_v1",
+     "version": "25b1e183a352-5b5b6806",
+     "cls": "carry",
+     "split": "validate",
+     "trades": 1,
+     "mean_bp": -31.4,
+     "median_bp": null,
+     "mean_r": -0.058,
+     "stressed_bp": -43.6,
+     "win_rate": 0.0,
+     "t": null,
+     "stressed_t": null,
+     "req_t": 2.2414,
+     "verdict": "BLOCK",
+     "reasons": [
+      "min_trades: 1 trades (need >= 50)",
+      "required_t: stressed t None vs required 2.241"
+     ],
+     "flags": [],
+     "holdout": "Frozen, not opened",
+     "trials_logged": 4,
+     "window": [
+      "2025-09-22",
+      "2026-05-01"
+     ],
+     "format": "checklist"
     }
    ],
    "walk_forward": {
@@ -1363,11 +1500,15 @@
     }
    },
    "trials": {
-    "breakout_v2_1h": 3
+    "breakout_v2_1h": 3,
+    "breakout_v2_1h_v21": 2,
+    "okx_funding_carry_v1": 2
    },
    "trials_v1_and_v2": {
     "breakout_v1": 10,
-    "breakout_v2_1h": 3
+    "breakout_v2_1h": 3,
+    "breakout_v2_1h_v21": 2,
+    "okx_funding_carry_v1": 2
    }
   },
   "gold": {
@@ -1520,6 +1661,7 @@
      "trades": 63,
      "mean_bp": 7.0,
      "median_bp": -12.9,
+     "mean_r": 0.114,
      "stressed_bp": 3.4,
      "win_rate": 34.9,
      "t": 0.73,
@@ -1538,7 +1680,8 @@
      "window": [
       "2023-12-01",
       "2025-09-22"
-     ]
+     ],
+     "format": "legacy"
     },
     {
      "rule": "breakout_v2_1h_xau",
@@ -1548,6 +1691,7 @@
      "trades": 30,
      "mean_bp": 33.0,
      "median_bp": -1.2,
+     "mean_r": 0.397,
      "stressed_bp": 29.4,
      "win_rate": 46.7,
      "t": 1.58,
@@ -1566,7 +1710,64 @@
      "window": [
       "2025-09-22",
       "2026-05-01"
-     ]
+     ],
+     "format": "legacy"
+    },
+    {
+     "rule": "xau_us_open_orb_1m_v1_1",
+     "version": "ccbdc954101d-474be855",
+     "cls": "XAU/USD",
+     "split": "build",
+     "trades": 120,
+     "mean_bp": -2.1,
+     "median_bp": -23.2,
+     "mean_r": -0.126,
+     "stressed_bp": -3.9,
+     "win_rate": 36.7,
+     "t": -0.56,
+     "stressed_t": -1.02,
+     "req_t": 1.96,
+     "verdict": "BLOCK",
+     "reasons": [
+      "expectancy -2.14 bp not positive after costs",
+      "expectancy at 2x slippage -3.93 bp not positive"
+     ],
+     "flags": [],
+     "holdout": "Frozen, not opened",
+     "trials_logged": 2,
+     "window": [
+      "2024-05-01",
+      "2025-07-12"
+     ],
+     "format": "detail"
+    },
+    {
+     "rule": "xau_us_open_orb_1m_v1_1",
+     "version": "ccbdc954101d-474be855",
+     "cls": "XAU/USD",
+     "split": "validate",
+     "trades": 43,
+     "mean_bp": -4.2,
+     "median_bp": -23.7,
+     "mean_r": -0.126,
+     "stressed_bp": -5.9,
+     "win_rate": 37.2,
+     "t": -0.73,
+     "stressed_t": -1.02,
+     "req_t": 1.96,
+     "verdict": "BLOCK",
+     "reasons": [
+      "only 43 trades in this split (need >= 50)",
+      "expectancy -4.17 bp not positive after costs"
+     ],
+     "flags": [],
+     "holdout": "Frozen, not opened",
+     "trials_logged": 2,
+     "window": [
+      "2025-07-12",
+      "2025-12-06"
+     ],
+     "format": "detail"
     }
    ],
    "trials": {
@@ -1581,56 +1782,56 @@
      "rows": 456,
      "from": "2026-11-19",
      "last": "2026-12-08 10:00 ET",
-     "age_h": 7.9
+     "age_h": 9.0
     },
     {
      "coin": "DOGE",
      "rows": 4320,
      "from": "2026-06-11",
      "last": "2026-12-08 09:00 ET",
-     "age_h": 8.9
+     "age_h": 10.0
     },
     {
      "coin": "ETH",
      "rows": 456,
      "from": "2026-11-19",
      "last": "2026-12-08 10:00 ET",
-     "age_h": 7.9
+     "age_h": 9.0
     },
     {
      "coin": "SOL",
      "rows": 4320,
      "from": "2026-06-11",
      "last": "2026-12-08 09:00 ET",
-     "age_h": 8.9
+     "age_h": 10.0
     },
     {
      "coin": "XRP",
      "rows": 456,
      "from": "2026-11-19",
      "last": "2026-12-08 10:00 ET",
-     "age_h": 7.9
+     "age_h": 9.0
     }
    ],
    "candles_1h": {
     "coins": 5,
     "oldest_last": "2026-12-08 10:00 ET",
-    "max_age_h": 7.9
+    "max_age_h": 9.0
    },
    "pull": {
     "log_exists": true,
-    "rate_limit_lines": 63,
+    "rate_limit_lines": 73,
     "last_loop": "[loop] 2026-12-08T16:49:31-05:00 rc=1",
     "last_failure": "COLLECT FAILED: BTC funding: RuntimeError: Hyperliquid HTTP ReadTimeout persisted after 6 attempts (+4 more)",
-    "log_updated": "2026-12-08 17:51 ET",
+    "log_updated": "2026-12-08 18:58 ET",
     "loop_running": true,
-    "started": "2026-12-08 12:44 ET",
-    "cap_ends": "2026-12-08 17:44 ET",
+    "started": "2026-12-08 12:45 ET",
+    "cap_ends": "2026-12-08 17:45 ET",
     "collector_running": true
    },
    "dukascopy_xau": {
     "last_bar": "2026-12-07 18:00 ET",
-    "last_bar_age_h": 23.9,
+    "last_bar_age_h": 25.0,
     "file_updated": "2026-12-08 14:30 ET"
    }
   }
